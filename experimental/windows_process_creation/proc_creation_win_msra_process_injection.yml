@@ -11,10 +11,24 @@ detect:
       op: ends with
       path: event/PARENT/FILE_PATH
       value: \msra.exe
-    - case sensitive: false
-      op: ends with
-      path: event/PARENT/COMMAND_LINE
-      value: msra.exe
+    - op: or
+      rules:
+      - case sensitive: false
+        op: ends with
+        path: event/PARENT/COMMAND_LINE
+        value: msra.exe
+      - case sensitive: false
+        op: ends with
+        path: event/PARENT/COMMAND_LINE
+        value: 'msra.exe '
+      - case sensitive: false
+        op: ends with
+        path: event/PARENT/COMMAND_LINE
+        value: msra.exe"
+      - case sensitive: false
+        op: ends with
+        path: event/PARENT/COMMAND_LINE
+        value: 'msra.exe" '
     - op: or
       rules:
       - case sensitive: false

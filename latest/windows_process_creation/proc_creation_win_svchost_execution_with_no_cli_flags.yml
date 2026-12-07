@@ -9,10 +9,24 @@ detect:
     rules:
     - op: and
       rules:
-      - case sensitive: false
-        op: ends with
-        path: event/COMMAND_LINE
-        value: svchost.exe
+      - op: or
+        rules:
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: svchost.exe
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: 'svchost.exe '
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: svchost.exe"
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: 'svchost.exe" '
       - case sensitive: false
         op: ends with
         path: event/FILE_PATH
@@ -20,28 +34,66 @@ detect:
     - not: true
       op: or
       rules:
-      - op: or
+      - op: and
         rules:
+        - op: or
+          rules:
+          - case sensitive: false
+            op: starts with
+            path: event/PARENT/FILE_PATH
+            value: C:\ProgramData\Microsoft\Windows Defender\Platform\
+          - case sensitive: false
+            op: starts with
+            path: event/PARENT/FILE_PATH
+            value: C:\Program Files\Windows Defender\
+          - case sensitive: false
+            op: starts with
+            path: event/PARENT/FILE_PATH
+            value: C:\Program Files (x86)\Windows Defender\
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
-          value: \rpcnet.exe
-        - case sensitive: false
-          op: ends with
-          path: event/PARENT/FILE_PATH
-          value: \rpcnetp.exe
-      - not: true
-        op: exists
-        path: event/COMMAND_LINE
+          value: \MsMpEng.exe
+      - op: and
+        rules:
+        - op: or
+          rules:
+          - case sensitive: false
+            op: starts with
+            path: event/PARENT/FILE_PATH
+            value: C:\Windows\System32\
+          - case sensitive: false
+            op: starts with
+            path: event/PARENT/FILE_PATH
+            value: C:\Windows\SysWOW64\
+        - op: or
+          rules:
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \rpcnet.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \rpcnetp.exe
 respond:
 - action: report
   metadata:
     author: David Burkett, @signalblur
-    description: It is extremely abnormal for svchost.exe to spawn without any CLI
-      arguments and is normally observed when a malicious process spawns the process
-      and injects code into the process memory space.
+    description: 'Detects svchost.exe execution where the CommandLine contains no
+      flags after the executable name.
+
+      Legitimate svchost instances always include service group flags (e.g. "-k NetworkService"),
+      so a
+
+      CommandLine ending at the executable path is abnormal and may indicate a malicious
+      process spawning
+
+      svchost for code injection or other malicious activity.
+
+      '
     falsepositives:
-    - Rpcnet.exe / rpcnetp.exe which is a lojack style software. https://www.blackhat.com/docs/us-14/materials/us-14-Kamlyuk-Kamluk-Computrace-Backdoor-Revisited.pdf
+    - Unknown
     level: high
     references:
     - https://web.archive.org/web/20180718061628/https://securitybytes.io/blue-team-fundamentals-part-two-windows-processes-759fe15965e2
@@ -49,5 +101,5 @@ respond:
     - attack.privilege-escalation
     - attack.stealth
     - attack.t1055
-  name: Suspect Svchost Activity
+  name: Svchost Execution Without CLI Flags
 

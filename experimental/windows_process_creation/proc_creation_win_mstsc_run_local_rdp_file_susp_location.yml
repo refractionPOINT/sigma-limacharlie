@@ -26,7 +26,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.rdp '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .rdp"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.rdp" '
     - op: or
       rules:
       - case sensitive: false

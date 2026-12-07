@@ -42,7 +42,15 @@ detect:
         - case sensitive: false
           op: ends with
           path: event/COMMAND_LINE
+          value: ' StartW"'
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
           value: ',StartW'
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: ',StartW"'
 respond:
 - action: report
   metadata:

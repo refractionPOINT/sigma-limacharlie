@@ -26,7 +26,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: 'Wuauclt '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: Wuauclt"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: 'Wuauclt" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: Wuauclt.exe
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: 'Wuauclt.exe '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: Wuauclt.exe"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: 'Wuauclt.exe" '
 respond:
 - action: report
   metadata:

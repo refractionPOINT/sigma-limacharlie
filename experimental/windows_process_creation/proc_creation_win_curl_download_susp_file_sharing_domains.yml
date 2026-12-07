@@ -190,7 +190,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.ps1 '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .ps1'
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.ps1'' '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -198,7 +206,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.ps1" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .dat
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.dat '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -206,7 +222,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.dat'' '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .dat"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.dat" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -214,7 +238,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.msi '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .msi'
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.msi'' '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -222,7 +254,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.msi" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .bat
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.bat '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -230,7 +270,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.bat'' '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .bat"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.bat" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -238,7 +286,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.exe '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .exe'
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.exe'' '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -246,7 +302,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.exe" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .vbs
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.vbs '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -254,7 +318,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.vbs'' '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .vbs"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.vbs" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -262,7 +334,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.vbe '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .vbe'
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.vbe'' '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -270,7 +350,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.vbe" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .hta
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.hta '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -278,7 +366,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.hta'' '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .hta"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.hta" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -286,7 +382,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.dll '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .dll'
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.dll'' '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -294,7 +398,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.dll" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .psm1
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.psm1 '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -302,7 +414,15 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.psm1'' '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .psm1"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.psm1" '
 respond:
 - action: report
   metadata:

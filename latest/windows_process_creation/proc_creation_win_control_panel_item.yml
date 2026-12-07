@@ -31,10 +31,24 @@ detect:
           value: CurrentVersion\Control Panel\CPLs
     - op: and
       rules:
-      - case sensitive: false
-        op: ends with
-        path: event/COMMAND_LINE
-        value: .cpl
+      - op: or
+        rules:
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: .cpl
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: '.cpl '
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: .cpl"
+        - case sensitive: false
+          op: ends with
+          path: event/COMMAND_LINE
+          value: '.cpl" '
       - not: true
         op: or
         rules:

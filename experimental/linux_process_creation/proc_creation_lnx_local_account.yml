@@ -79,6 +79,14 @@ detect:
             op: ends with
             path: event/FILE_PATH
             value: /vim
+          - case sensitive: true
+            op: ends with
+            path: event/FILE_PATH
+            value: /vim.basic
+          - case sensitive: true
+            op: ends with
+            path: event/FILE_PATH
+            value: /vim.tiny
         - op: or
           rules:
           - case sensitive: false
@@ -145,6 +153,10 @@ detect:
           op: ends with
           path: event/FILE_PATH
           value: /w
+        - case sensitive: true
+          op: ends with
+          path: event/FILE_PATH
+          value: /w.procps
         - case sensitive: true
           op: ends with
           path: event/FILE_PATH

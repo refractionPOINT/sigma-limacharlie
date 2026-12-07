@@ -26,7 +26,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.bin '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .bin"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.bin" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .bmp
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.bmp '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .bmp"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.bmp" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -34,7 +58,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.cr2 '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .cr2"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.cr2" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .dat
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.dat '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .dat"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.dat" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -42,7 +90,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.eps '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .eps"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.eps" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .gif
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.gif '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .gif"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.gif" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -50,7 +122,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.ico '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .ico"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.ico" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .jpeg
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.jpeg '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .jpeg"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.jpeg" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -58,7 +154,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.jpg '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .jpg"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.jpg" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .log
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.log '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .log"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.log" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -66,7 +186,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.nef '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .nef"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.nef" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .orf
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.orf '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .orf"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.orf" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -74,7 +218,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.png '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .png"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.png" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .raw
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.raw '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .raw"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.raw" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -82,7 +250,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.rtf '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .rtf"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.rtf" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .sr2
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.sr2 '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .sr2"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.sr2" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -90,7 +282,31 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.temp '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .temp"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.temp" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .tif
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.tif '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .tif"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.tif" '
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
@@ -98,11 +314,47 @@ detect:
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.tiff '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .tiff"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.tiff" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .tmp
       - case sensitive: false
         op: ends with
         path: event/COMMAND_LINE
+        value: '.tmp '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .tmp"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.tmp" '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
         value: .txt
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.txt '
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: .txt"
+      - case sensitive: false
+        op: ends with
+        path: event/COMMAND_LINE
+        value: '.txt" '
 respond:
 - action: report
   metadata:
