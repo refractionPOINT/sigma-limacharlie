@@ -56,7 +56,7 @@ detect:
       - op: or
         rules:
         - case sensitive: false
-          op: is
+          op: contains
           path: event/PARENT/COMMAND_LINE
           value: /../../
         - case sensitive: false

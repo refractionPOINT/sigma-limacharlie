@@ -40,7 +40,7 @@ detect:
       - case sensitive: false
         op: contains
         path: event/COMMAND_LINE
-        value: 'sv o (New-Object IO.MemorySteam);sv d '
+        value: 'sv o (New-Object IO.MemoryStream);sv d '
       - case sensitive: false
         op: contains
         path: event/COMMAND_LINE
@@ -61,6 +61,7 @@ respond:
     level: high
     references:
     - https://specterops.io/blog/2020/06/04/covenant-v0-5/
+    - https://github.com/cobbr/Covenant/blob/5decc3ccfab04e6e881ed00c9de649740dac8ad1/Covenant/Models/Launchers/PowerShellLauncher.cs
     tags:
     - attack.execution
     - attack.stealth
