@@ -14,15 +14,23 @@ detect:
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
-          value: \w3wp.exe
+          value: \ArcSOC.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
-          value: \php-cgi.exe
+          value: \apache.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
-          value: \nginx.exe
+          value: \apache2.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \caddy.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \frankenphp.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
@@ -30,7 +38,59 @@ detect:
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
-          value: \caddy.exe
+          value: \iisexpress.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \lighttpd.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \nginx.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php-cgi.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php-fpm.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php-win.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \phpdbg.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \roadrunner.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat10.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat9.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \unit.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \w3wp.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
@@ -312,8 +372,12 @@ respond:
   metadata:
     author: Florian Roth (Nextron Systems), Jonhnathan Ribeiro, Anton Kutepov, oscd.community,
       Chad Hudson, Matt Anderson
-    description: Detects certain command line parameters often used during reconnaissance
+    description: 'Detects certain command line parameters often used during reconnaissance
       activity via web shells
+
+      or following successful remote code execution (RCE) on a web server process.
+
+      '
     falsepositives:
     - Unknown
     level: high
@@ -322,11 +386,13 @@ respond:
     - https://unit42.paloaltonetworks.com/bumblebee-webshell-xhunt-campaign/
     - https://www.huntress.com/blog/threat-advisory-oh-no-cleo-cleo-software-actively-being-exploited-in-the-wild
     tags:
+    - attack.initial-access
     - attack.persistence
     - attack.discovery
+    - attack.t1190
     - attack.t1505.003
     - attack.t1018
     - attack.t1033
     - attack.t1087
-  name: Webshell Detection With Command Line Keywords
+  name: Suspicious Web Server Child Process Reconnaissance Activity
 

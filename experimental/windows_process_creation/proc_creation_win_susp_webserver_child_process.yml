@@ -16,11 +16,35 @@ detect:
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
+            value: \ArcSOC.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \apache.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \apache2.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
             value: \caddy.exe
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
+            value: \frankenphp.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
             value: \httpd.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \iisexpress.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \lighttpd.exe
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
@@ -32,7 +56,23 @@ detect:
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
+            value: \php-fpm.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \php-win.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
             value: \php.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \phpdbg.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \roadrunner.exe
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
@@ -40,7 +80,19 @@ detect:
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
+            value: \tomcat10.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \tomcat9.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
             value: \UMWorkerProcess.exe
+          - case sensitive: false
+            op: ends with
+            path: event/PARENT/FILE_PATH
+            value: \unit.exe
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
@@ -48,7 +100,7 @@ detect:
           - case sensitive: false
             op: ends with
             path: event/PARENT/FILE_PATH
-            value: \ws_TomcatService.exe
+            value: \ws_tomcatservice.exe
         - op: and
           rules:
           - op: or

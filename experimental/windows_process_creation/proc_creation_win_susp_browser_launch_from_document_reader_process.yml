@@ -74,11 +74,11 @@ detect:
       - case sensitive: false
         op: matches
         path: event/COMMAND_LINE
-        re: .*http://ad\.foxitsoftware\.com/adlog\.php..*
+        re: .*http://ad\.foxitsoftware\.com/adlog\.php\?.*
       - case sensitive: false
         op: matches
         path: event/COMMAND_LINE
-        re: .*https://globe\-map\.foxitservice\.com/go\.php.do=redirect.*
+        re: .*https://globe\-map\.foxitservice\.com/go\.php\?do=redirect.*
 respond:
 - action: report
   metadata:

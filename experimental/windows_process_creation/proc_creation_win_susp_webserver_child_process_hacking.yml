@@ -14,11 +14,35 @@ detect:
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
+          value: \ArcSOC.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \apache.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \apache2.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
           value: \caddy.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
+          value: \frankenphp.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
           value: \httpd.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \iisexpress.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \lighttpd.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
@@ -27,6 +51,42 @@ detect:
           op: ends with
           path: event/PARENT/FILE_PATH
           value: \php-cgi.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php-fpm.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php-win.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \php.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \phpdbg.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \roadrunner.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat10.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \tomcat9.exe
+        - case sensitive: false
+          op: ends with
+          path: event/PARENT/FILE_PATH
+          value: \unit.exe
         - case sensitive: false
           op: ends with
           path: event/PARENT/FILE_PATH
@@ -225,9 +285,11 @@ respond:
 - action: report
   metadata:
     author: Florian Roth (Nextron Systems)
-    description: 'Detects certain parent child patterns found in cases in which a
-      web shell is used to perform certain credential dumping or exfiltration activities
-      on a compromised system
+    description: 'Detects certain parent child patterns associated with credential
+      dumping or exfiltration activities spawned from web server processes.
+
+      This may indicate post-exploitation activity following a successfully deployed
+      web shell or remote code execution (RCE) on a public-facing application.
 
       '
     falsepositives:
@@ -236,11 +298,13 @@ respond:
     references:
     - https://youtu.be/7aemGhaE9ds?t=641
     tags:
+    - attack.initial-access
     - attack.persistence
     - attack.discovery
+    - attack.t1190
     - attack.t1505.003
     - attack.t1018
     - attack.t1033
     - attack.t1087
-  name: Webshell Hacking Activity Patterns
+  name: Suspicious Web Server Child Process Hacking Activity
 
