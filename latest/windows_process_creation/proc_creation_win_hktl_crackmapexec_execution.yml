@@ -44,11 +44,7 @@ detect:
         - case sensitive: false
           op: contains
           path: event/COMMAND_LINE
-          value: ' -p '
-        - case sensitive: false
-          op: contains
-          path: event/COMMAND_LINE
-          value: ' -H ''NTHASH'''
+          value: ' -H '
       - op: and
         rules:
         - case sensitive: false
